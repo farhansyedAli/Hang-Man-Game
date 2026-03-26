@@ -1,0 +1,166 @@
+ACID:It is related to chemistry
+ADDITION:It is a basic mathematical operation
+ADJUSTMENT:It is related to making small changes
+ADVERTISEMENT:It is related to promoting products or services
+AIR:It is what we breathe
+AMOUNT:It refers to a quantity of something
+AMUSEMENT:It is related to entertainment
+AMERICA:It is a country
+ANGLE:It is a measure in geometry
+ANIMAL:It refers to a living creature
+APPARATUS:It is a tool or equipment
+APPLE:It is a type of fruit
+ARCH:It is a curved structure
+ARGUMENT:It is a form of disagreement or debate
+ARM:It is a part of the human body
+ARMY:It is a large organized military force
+ART:It is related to creative expression
+BALANCE:It is related to stability and equilibrium
+BALL:It is used in many sports
+BAND:It is a group of musicians or a loop of material
+BASE:It is the foundation or starting point of something
+BASIN:It is a container used to hold water
+BASKET:It is a container used to hold things
+BATH:It is related to washing the body
+BED:It is a piece of furniture used for sleeping
+BEE:It is an insect that makes honey
+BELL:It is an instrument that makes a ringing sound
+BERRY:It is a small juicy fruit
+Bike:It is a transport vehicle
+BIRD:It is a flying animal with feathers
+BIRTH:It is the beginning of life
+BLADE:It is the cutting part of a tool or weapon
+BLOOD:It circulates through the body
+BOARD:It is a flat piece of wood or other material
+BOAT:It is a vehicle used for traveling on water
+BODY:It is the physical structure of a living being
+BONE:It is a hard part of the skeleton
+BOOK:It is a collection of written pages
+BOOT:It is a type of footwear
+BOTTLE:It is a container used to hold liquids
+BOX:It is a container with flat sides
+BRAIN:It is the organ that controls thoughts and actions
+BRAKE:It is a device used to stop a vehicle
+BRANCH:It is a part of a tree or an extension of an organization
+BRASS:It is a metal alloy made of copper and zinc
+BREAD:It is a staple food made from flour
+BREATH:It is the act of inhaling and exhaling air
+BRICK:It is a building material made of clay
+BRIDGE:It is a structure built over water to connect two places
+BUCKET:It is a container used to carry liquids
+BUILDING:It is a structure with walls and a roof
+BULB:It is a source of artificial light
+BUTTON:It is a small object used to fasten clothing
+CAKE:It is a sweet baked dessert
+CAMERA:It is a device used to take photographs
+CANVAS:It is a strong fabric used for sails or painting
+CARD:It is a small piece of stiff paper used for playing games
+CARRIAGE:It is a vehicle used for transporting people
+CART:It is a vehicle with wheels used for carrying goods
+CAT:It is a small domesticated carnivorous mammal
+CHAIN:It is a series of connected links
+CHALK:It is a soft white limestone used for writing on blackboards
+CHANCE:It is an opportunity or probability of something happening
+CHEESE:It is a dairy product made from milk
+CHEST:It is a storage box or the front part of the human torso
+CHIN:It is the part of the face
+CHURCH:It is a building used for Christian worship
+CIRCLE:It is a round shape with no corners
+CIVIC:It is transport vehicle
+CLOCK:It is a device used to measure and indicate time
+CLOTH:It is a fabric used for making clothes
+CLOUD:It is a visible mass of condensed water vapor in the sky
+COAL:It is a black rock used as a fuel
+COAT:It is an outer garment worn for warmth
+COFFEE:It is related to food
+COLLAR:It is the part of a shirt that encircles the neck
+COMB:It is a tool used to arrange hair
+COMFORT:It is a state of physical ease
+COMMITTEE:It is a group of people appointed for a specific function
+COMPANY:It is a business organization
+COMPARISON:It is the act of comparing two or more things
+COMPETITION:It is a contest between individuals or groups
+COMPUTER:It is a machine that makes life easy
+CONDITION:It refers to the state of something
+CONNECTION:It is a link or relationship between two or more things
+CONTROL:It is the power to influence or direct behavior
+COOK:It is a person who prepares food
+COPPER:It is a reddish-brown metal used in electrical wiring
+COPY:It is a duplicate of an original item
+CORD:It is a long flexible string or rope
+CORK:It is the buoyant material used to seal bottles
+COROLLA:It is transport vehicle
+COTTON:It is a soft fluffy fiber used in textiles
+COUNTRY:It is a nation with its own government
+COVER:It is something that protects or conceals
+COW:It is a large domesticated ungulate used for milk and meat
+CRACK:It is a line on a surface where something has split
+CREDIT:It is the ability to borrow money or a recognition for a job well done
+CRIME:It is an unlawful act punishable by the government
+CRUSH:It is the act of pressing something hard to destroy its shape
+CUP:It is a small open container used for drinking
+CURTAIN:It is a piece of cloth that covers a window
+CURVE:It is a smoothly bending line or surface
+CUSHION:It is a soft bag of material used for sitting or leaning on
+DAMAGE:It is harm or injury to something
+DANGER:It is the possibility of harm or injury
+DAUGHTER:It is a female offspring
+DAY:It is a period of 24 hours
+DEATH:It is the end of life
+DEBT:It is money owed by one party to another
+DEGREE:It is a unit of measurement or an academic qualification
+DESIGN:It is a plan or drawing produced to show the look of something
+DESIRE:It is a strong feeling of wanting something
+DETAIL:It is a small part of something larger
+DEVELOPMENT:It is the process of growth or improvement
+DIGESTION:It is the process by which food is broken down in the body
+DIRECTION:It is the course along which someone or something moves
+DISCOVERY:It is the act of finding something new
+DISEASE:It is a disorder of structure or function in a living organism
+DISGUST:It is a feeling of revulsion or strong disapproval
+DISTANCE:It is the length of space between two points
+DIVISION:It is the act of separating something into parts
+DOG:It is a domesticated carnivorous mammal
+DOOR:It is a movable barrier used to close off an entrance
+DOUBT:It is a feeling of uncertainty
+DRAIN:It is a pipe that carries away waste water
+DRAWER:It is a sliding box in a piece of furniture
+DRESS:It is a one-piece garment for women or girls
+DRINK:It is a liquid that can be consumed
+DROP:It is a small round or pear-shaped portion of liquid
+DUST:It is fine dry particles of matter
+EAR:It is the organ used for hearing
+EARTH:It is the planet we live on
+EDGE:It is the boundary line of a surface
+EDUCATION:It is the process of receiving or giving systematic instruction
+EFFECT:It is a change that is a result of an action
+EGG:It is an oval or round object laid by female birds
+ELASTIC:It is a flexible and stretchable material
+ENGINE:It is a machine designed to convert energy into useful mechanical motion
+ERROR:It is a mistake
+EXAMPLE:It is something that serves as a pattern or model
+EXCHANGE:It is the act of giving one thing and receiving another
+EXPERIENCE:It is the knowledge gained from direct involvement
+EXPERT:It is a person with a high level of knowledge or skill
+EYE:It is the organ used for seeing
+FACE:It is the front part of the head
+FACT:It is a piece of information that is true
+FALL:It is the act of moving downward
+FAMILY:It is a group of related individuals living together
+FARM:It is a piece of land used for growing crops or raising animals
+FEATHER:It is the outer covering of a bird
+FICTION:It is literature created from the imagination
+FIELD:It is an open area of land
+FIGHT:It is a violent confrontation
+FINGER:It is one of the digits on the hand
+FIRE:It is the rapid oxidation of a material in the chemical process of combustion
+HONDA:It is a low transport vehicle company
+JUPITER:It is related to solar system
+KITE:It fly high
+LONDON:It is a city
+MANGO:It is a fruit
+PAKISTAN:It is a country
+SMARTPHONE:It is used for communication
+TELEPHONE:It is used for communication
+TOYOTA:It is a low transport vehicle company
+UMBRELLA:It is used on a rainy day
